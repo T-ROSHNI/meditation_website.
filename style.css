@@ -1,0 +1,179 @@
+/* Background Animation */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #b3ffd9, #99e6ff, #cc99ff);
+    background-size: 300% 300%;
+    animation: bg 12s ease infinite;
+}
+
+@keyframes bg {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Header */
+.header {
+    background: rgba(0,0,0,0.4);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 25px;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ffe6ff;
+    transform: scale(1.15);
+}
+
+/* Hero Section */
+.hero {
+    padding: 70px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero-btn {
+    padding: 12px 30px;
+    border-radius: 25px;
+    border: none;
+    font-size: 18px;
+    background: #4b0082;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #330066;
+    transform: scale(1.1);
+}
+
+/* Home Content */
+.home-content {
+    text-align: center;
+    padding: 40px;
+}
+
+.med-link {
+    color: #4b0082;
+    font-size: 18px;
+    text-decoration: underline;
+}
+
+/* Sub Header */
+.sub-header {
+    background: rgba(0,0,0,0.45);
+    padding: 35px;
+    text-align: center;
+    color: white;
+}
+
+/* Content */
+.content {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Table */
+.table {
+    width: 80%;
+    margin: auto;
+    background: white;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table th {
+    background: #6600cc;
+    color: white;
+    padding: 12px;
+}
+
+.table td {
+    background: #f2e6ff;
+    padding: 12px;
+}
+
+/* List */
+.list {
+    list-style: circle;
+    font-size: 18px;
+    text-align: left;
+    width: fit-content;
+    margin: auto;
+}
+
+/* Contact Form */
+.contact-form {
+    width: 450px;
+    margin: auto;
+    text-align: left;
+}
+
+.contact-form input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 2px solid #6600cc;
+}
+
+.form-btn {
+    padding: 12px 25px;
+    border: none;
+    background: #6600cc;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.form-btn:hover {
+    background: #4b0082;
+}
+
+/* Cards */
+.class-cards, .features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+}
+
+.card {
+    width: 260px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+    transition: 0.4s;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+/* Footer */
+.footer {
+    background: rgba(0,0,0,0.4);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
